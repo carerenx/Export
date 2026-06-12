@@ -1,0 +1,89 @@
+---
+source: AUTOSAR_SWS_DiagnosticEventManager.pdf
+doc_short: DEM R4.2.2
+category: autosar
+chapter: 11
+title: 11 Not Applicable Requirements
+pages: 475-475
+generated: 2026-06-12
+---
+
+# 11 Not Applicable Requirements
+
+[Original PDF pages 475-475]
+
+
+<!-- page 475 -->
+
+Speciﬁcation of Diagnostic Event Manager
+AUTOSAR Release 4.2.2
+Not Applicable Requirements
+[SWS_Dem_00999] ⌈These requirements are not applicable to this speciﬁcation.
+⌋(SRS_BSW_00005,
+SRS_BSW_00161,
+SRS_BSW_00162,
+SRS_BSW_00164,
+SRS_BSW_00168,
+SRS_BSW_00170,
+SRS_BSW_00171,
+SRS_BSW_00324,
+SRS_BSW_00326,
+SRS_BSW_00327,
+SRS_BSW_00331,
+SRS_BSW_00337,
+SRS_BSW_00338,
+SRS_BSW_00339,
+SRS_BSW_00341,
+SRS_BSW_00347,
+SRS_BSW_00348,
+SRS_BSW_00350,
+SRS_BSW_00353,
+SRS_BSW_00357,
+SRS_BSW_00359,
+SRS_BSW_00360,
+SRS_BSW_00361,
+SRS_BSW_00369,
+SRS_BSW_00374,
+SRS_BSW_00375,
+SRS_BSW_00379,
+SRS_BSW_00382,
+SRS_BSW_00387,
+SRS_BSW_00433,
+SRS_BSW_00434,
+SRS_Diag_04005,
+SRS_Diag_04006,
+SRS_Diag_04007,
+SRS_Diag_04015,
+SRS_Diag_04016,
+SRS_Diag_04019,
+SRS_Diag_04020,
+SRS_Diag_04021,
+SRS_Diag_04032,
+SRS_Diag_04033,
+SRS_Diag_04036,
+SRS_Diag_04059,
+SRS_Diag_04064,
+SRS_Diag_04072,
+SRS_Diag_04075,
+SRS_Diag_04086,
+SRS_Diag_04087,
+SRS_Diag_04089,
+SRS_Diag_04090,
+SRS_Diag_04091,
+SRS_Diag_04097,
+SRS_Diag_04098,
+SRS_Diag_04100,
+SRS_Diag_04101,
+SRS_Diag_04119,
+SRS_Diag_04120,
+SRS_Diag_04121,
+SRS_Diag_04135,
+SRS_Diag_04136,
+SRS_Diag_04138,
+SRS_Diag_04139,
+SRS_Diag_04142,
+SRS_Diag_04143,
+SRS_Diag_04144, SRS_Diag_04145, SRS_Diag_04146)
+475 of 475
+— AUTOSAR CONFIDENTIAL —
+Document ID 019: AUTOSAR_SWS_DiagnosticEventManager

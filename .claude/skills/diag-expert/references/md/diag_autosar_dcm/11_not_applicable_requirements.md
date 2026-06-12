@@ -1,0 +1,38 @@
+---
+source: AUTOSAR_SWS_DiagnosticCommunicationManager.pdf
+doc_short: DCM R4.2.2
+category: autosar
+chapter: 11
+title: 11 Not applicable requirements
+pages: 523-523
+generated: 2026-06-12
+---
+
+# 11 Not applicable requirements
+
+[Original PDF pages 523-523]
+
+
+<!-- page 523 -->
+
+Specification of Diagnostic Communication Manager 
+AUTOSAR Release 4.2.2 
+ 
+523 of 523 
+Document ID 018: AUTOSAR_SWS_DiagnosticCommunicationManager 
+- AUTOSAR confidential - 
+Not applicable requirements 
+[SWS_Dcm_00999] ⌈ These requirements are not applicable to this specification. ⌋ 
+(BSW159, SWS_BSW_00170, SWS_BSW_00383, SWS_BSW_00387, 
+SWS_BSW_00375, SWS_BSW_00416, SWS_BSW_00406, SWS_BSW_00437, 
+SWS_BSW_00168, SWS_BSW_00423, SWS_BSW_00425, SWS_BSW_00426, 
+SWS_BSW_00427, SWS_BSW_00428, SWS_BSW_00429, SWS_BSW_00432, 
+SWS_BSW_00433, SWS_BSW_00336, SWS_BSW_00339, SWS_BSW_00422, 
+SWS_BSW_00417, SWS_BSW_00409, SWS_BSW_00385, SWS_BSW_00386, 
+SWS_BSW_00455, SWS_BSW_00161, SWS_BSW_00162, SWS_BSW_00005, 
+SWS_BSW_00415, SWS_BSW_00164, SWS_BSW_00326, SWS_BSW_00342, 
+SWS_BSW_00453, SWS_BSW_00413, SWS_BSW_00347, SWS_BSW_00307, 
+SWS_BSW_00314, SWS_BSW_00447, SWS_BSW_00361, SWS_BSW_00328, 
+SWS_BSW_00439, SWS_BSW_00378, SWS_BSW_00440, SWS_BSW_00443, 
+SWS_BSW_00444, SWS_BSW_00445, SWS_BSW_00446, SWS_BSW_00172, 
+SWS_BSW_00010, SWS_BSW_00321, SWS_BSW_00341, SWS_BSW_00334)
